@@ -23,13 +23,11 @@ Two practical requirements drive the methodology used here (see Lütkepohl, 2005
   included, so the script reports results across a *range* of lags, and additionally fits a
   VAR model whose lag order is chosen by AIC to study impulse responses.
 
-This script grew out of the worked Granger-causality examples in
-[`04_GrangerCausality.ipynb`](04_GrangerCausality.ipynb) (Chapter 4 notes by Carlo Vincienzo
-G. Dajac) and an applied study of the relationship between the **S&P 500** and the
-**CBOE VIX** ("fear index") based on Shah (2024, *International Journal of Social Science
-and Economic Research*) — a classic example of a strong, well-documented
-volatility ⇄ equity-return feedback loop. It has since been generalized so the same
-analysis can be pointed at *any* two daily price series via `--s1`/`--s2`.
+This script grew out of the worked Granger-causality example in an applied study of 
+the relationship between the **S&P 500** and the **CBOE VIX** ("fear index") 
+based on Shah (2024, *International Journal of Social Science and Economic Research*) — 
+a classic example of a strong, well-documented volatility ⇄ equity-return feedback loop. 
+It has since been generalized to be pointed at *any* two daily price series via `--s1`/`--s2`.
 
 ## Requirements
 
